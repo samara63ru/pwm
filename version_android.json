@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
-  "apk_url": "https://github.com/samara63ru/pwm/releases/download/v1.0.3/PWMarathon_v1.0.3.apk",
-  "changelog": "• Добавлены настройки Заоблачного мира (Дома) в карточке персонажа\n• Обновлен список Восточных земель (Покоя, Тяньюй, Цзинсюань)"
+  "version": "1.0.5",
+  "apk_url": "https://github.com/samara63ru/pwm/releases/download/v1.0.3/PWMarathon_v1.0.5.apk",
+  "changelog": "Исправлен выбор дат через календарь в заданиях (учет часового пояса)."
 }
