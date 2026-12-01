@@ -1,5 +1,5 @@
 {
   "version": "1.0.6",
-  "apk_url": "https://github.com/samara63ru/pwm/releases/download/v1.0.3/PWMarathon_v1.0.6.apk",
+  "apk_url": "https://github.com/samara63ru/pwm/releases/download/v1.0.6/PWMarathon_v1.0.6.apk",
   "changelog": "• Исправлен экспорт и импорт данных на Android 11+ (используется системный FilePicker)\n• Добавлена валидация числовых полей (только цифры)\n• Улучшена обработка ошибок при сохранении\n• Мелкие исправления интерфейса"
 }
